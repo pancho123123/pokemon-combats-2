@@ -51,28 +51,28 @@ def draw_text2(surface, text, size, x, y):
    surface.blit(text_surface, text_rect)
 
 def draw_hp_bar(surface, x, y, percentage):
-   BAR_LENGHT = 200
+   BAR_LENGTH = 200
    BAR_HEIGHT = 10
-   fill = (percentage / 100) * BAR_LENGHT
-   border = pygame.Rect(x, y, BAR_LENGHT, BAR_HEIGHT)
+   fill = (percentage / 100) * BAR_LENGTH
+   border = pygame.Rect(x, y, BAR_LENGTH, BAR_HEIGHT)
    fill = pygame.Rect(x, y, fill, BAR_HEIGHT)
    pygame.draw.rect(surface, GREEN, fill)
    pygame.draw.rect(surface, WHITE, border, 2)
 
 def draw_hp_bar2(surface, x, y, percentage):
-   BAR_LENGHT = 200
+   BAR_LENGTH = 200
    BAR_HEIGHT = 10
-   fill = (percentage / 100) * BAR_LENGHT
-   border = pygame.Rect(x, y, BAR_LENGHT, BAR_HEIGHT)
+   fill = (percentage / 100) * BAR_LENGTH
+   border = pygame.Rect(x, y, BAR_LENGTH, BAR_HEIGHT)
    fill = pygame.Rect(x, y, fill, BAR_HEIGHT)
    pygame.draw.rect(surface, YELLOW, fill)
    pygame.draw.rect(surface, WHITE, border, 2)
 
 def draw_hp_bar3(surface, x, y, percentage):
-   BAR_LENGHT = 200
+   BAR_LENGTH = 200
    BAR_HEIGHT = 10
-   fill = (percentage / 100) * BAR_LENGHT
-   border = pygame.Rect(x, y, BAR_LENGHT, BAR_HEIGHT)
+   fill = (percentage / 100) * BAR_LENGTH
+   border = pygame.Rect(x, y, BAR_LENGTH, BAR_HEIGHT)
    fill = pygame.Rect(x, y, fill, BAR_HEIGHT)
    pygame.draw.rect(surface, RED, fill)
    pygame.draw.rect(surface, WHITE, border, 2)
